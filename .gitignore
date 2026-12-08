@@ -1,0 +1,17 @@
+# Python & virtual environments
+.venv/
+.tools/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Build & standalone binary artifacts (attach .exe to GitHub Releases; >100 MB exceeds git limit)
+build/
+dist/
+
+# IDE & OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
